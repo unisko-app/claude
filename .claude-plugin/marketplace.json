@@ -1,0 +1,17 @@
+{
+  "name": "unisko",
+  "owner": { "name": "Unisko", "url": "https://unisko.app" },
+  "metadata": {
+    "description": "Unisko dans Claude : votre gestion d'entreprise (clients, devis, factures, projets, employés IA) avec votre abonnement Claude."
+  },
+  "plugins": [
+    {
+      "name": "unisko",
+      "source": "./unisko",
+      "description": "Connecteur Unisko et compétences prêtes : point du matin, qualification d'opportunité, relances de devis, comptes rendus, règles des employés IA.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://unisko.app"
+    }
+  ]
+}
