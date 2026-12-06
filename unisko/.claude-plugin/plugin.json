@@ -1,0 +1,8 @@
+{
+  "name": "unisko",
+  "version": "0.1.0",
+  "description": "Unisko dans Claude : lire votre entreprise dans Unisko et y préparer du travail « à valider », avec votre abonnement Claude.",
+  "author": { "name": "Unisko", "url": "https://unisko.app" },
+  "homepage": "https://unisko.app",
+  "keywords": ["unisko", "crm", "devis", "factures", "projets", "employés IA"]
+}
