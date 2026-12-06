@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "unisko": {
+      "type": "http",
+      "url": "https://crm.unisko.app/api/mcp"
+    }
+  }
+}
